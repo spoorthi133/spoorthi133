@@ -13,7 +13,7 @@
 
 # LOCAL ENGINEER TURNS TRAINED MODELS INTO DEPLOYED PRODUCTS
 
-### *Spoorthi, a Full-Stack Developer and AI/ML Engineer, is building 3D U-Net pipelines and production APIs, and is currently seeking a 3-month internship.*
+### *Spoorthi, a Full-Stack Developer and AI/ML Engineer, is building 3D U-Net pipelines and production APIs.*
 
 > Sources close to the repositories confirm that her work "doesn't stay in a notebook." Projects are deployed, monitored, and in at least one case used by an entire department.
 
