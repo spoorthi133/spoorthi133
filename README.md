@@ -28,18 +28,13 @@
 
 ---
 
-### ⚡ What I'm Building
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🩻 **[Sinus Segmentation & Gender Prediction](https://github.com/spoorthi133/sinus_segmentation_gender_predication)** | 3D U-Net pipeline segmenting the maxillary sinus from CBCT scans, predicting gender from volumetric features (~85% accuracy) | PyTorch, 3D U-Net |
-| 🏭 **[Orbital Foundry](https://github.com/spoorthi133/Ai_Predictive_Maintainance)** — [Live Demo](https://aipredictivemaintainance-production.up.railway.app) | Real-time anomaly detection for manufacturing lines using Isolation Forest + live SSE sensor streams | React, FastAPI, scikit-learn |
-| 🧘 **[Constraint-First Wellness Planner](https://github.com/spoorthi133/IIT-HYD)** — [Demo](https://youtu.be/rfThdKopdKI) | LangGraph agent that builds & dynamically replans daily wellness plans as constraints change | React, FastAPI, LangGraph |
-| 🩺 **[Women Health Tracker](https://github.com/spoorthi133/women-HealthTracker)** | Cycle tracking + Gemini-powered symptom analysis & hormonal risk flagging | React, FastAPI, PostgreSQL, Gemini |
-| 📋 **[AIML Mini Project Tracker](https://github.com/spoorthi133/MiniProjectTracker)** — [Live Demo](https://mini-project-tracker-henna.vercel.app/login) | Full-stack workflow tool with role-based access, deployed for real departmental use | React, FastAPI, PostgreSQL, Gemini |
-
+###⚡ What I'm Building
+Project	What it does	Stack
+🩻 Sinus Segmentation & Gender Prediction	3D U-Net pipeline segmenting the maxillary sinus from CBCT scans, predicting gender from volumetric features (~85% accuracy).	PyTorch, 3D U-Net
+🧠 RepoMind	Code-understanding assistant that answers questions about GitHub repositories with exact line-level citations. Features AST-aware chunking, hybrid vector + full-text retrieval, and traceback diagnosis grounded in static-analysis findings. Achieved 68% recall@10 vs. 56% with naive chunking.	React, TypeScript, FastAPI, PostgreSQL, pgvector, Tree-sitter, Groq
+🩺 Women Health Tracker	Cycle tracking + Gemini-powered symptom analysis & hormonal risk flagging.	React, FastAPI, PostgreSQL, Gemini
+📋 AIML Mini Project Tracker — Live Demo	Full-stack workflow tool with role-based access, deployed for real departmental use.	React, FastAPI, PostgreSQL, Gemini
 ---
-
 ### 🧰 Tech Stack
 
 **Languages**
