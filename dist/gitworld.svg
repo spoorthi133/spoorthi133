@@ -102,93 +102,99 @@
   <rect x="0" y="195" width="900" height="65" fill="url(#gnd)"/>
 
   <!-- Columns / Buildings -->
-  <g class="col" data-week="0"><rect x="0.0" y="147" width="16.3" height="48"
-    fill="#3776ab" rx="1"/><polygon points="0.0,147 8.2,139.0 16.3,147"
-      fill="#ffd43b"/><rect class="win" x="7.0" y="151.0"
+  <g class="col" data-week="0"><rect x="0.0" y="139" width="16.3" height="56"
+    fill="#3776ab" rx="1"/><polygon points="0.0,139 8.2,131.0 16.3,139"
+      fill="#ffd43b"/><rect class="win" x="7.0" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="12.0" y="151.0"
+    <rect class="win" x="12.0" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="2.0" y="161.0"
+    <rect class="win" x="2.0" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="7.0" y="161.0"
+    <rect class="win" x="7.0" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="2.0" y="171.0"
+    <rect class="win" x="2.0" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="12.0" y="171.0"
+    <rect class="win" x="12.0" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="7.0" y="181.0"
+    <rect class="win" x="7.0" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="12.0" y="181.0"
+    <rect class="win" x="12.0" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/></g>
-  <g class="col" data-week="1"><rect x="17.3" y="118" width="16.3" height="77"
-    fill="#3776ab" rx="1"/><rect class="win" x="19.3" y="122.0"
+  <g class="col" data-week="1"><rect x="17.3" y="104" width="16.3" height="91"
+    fill="#3776ab" rx="1"/><rect class="win" x="19.3" y="108.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="24.3" y="122.0"
+    <rect class="win" x="24.3" y="108.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="19.3" y="132.0"
+    <rect class="win" x="19.3" y="118.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="29.3" y="132.0"
+    <rect class="win" x="29.3" y="118.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.5s"/>
-    <rect class="win" x="24.3" y="142.0"
+    <rect class="win" x="24.3" y="128.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.1s"/>
-    <rect class="win" x="29.3" y="142.0"
+    <rect class="win" x="29.3" y="128.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="19.3" y="152.0"
+    <rect class="win" x="19.3" y="138.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.7s"/>
-    <rect class="win" x="24.3" y="152.0"
+    <rect class="win" x="24.3" y="138.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="19.3" y="162.0"
+    <rect class="win" x="19.3" y="148.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.6s"/>
-    <rect class="win" x="29.3" y="162.0"
+    <rect class="win" x="29.3" y="148.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:4.2s"/>
-    <rect class="win" x="24.3" y="172.0"
+    <rect class="win" x="24.3" y="158.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:4.8s"/>
-    <rect class="win" x="29.3" y="172.0"
+    <rect class="win" x="29.3" y="158.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.1s"/></g>
-  <g class="col" data-week="2"><rect x="34.6" y="147" width="16.3" height="48"
-    fill="#3776ab" rx="1"/><polygon points="34.6,147 42.8,139.0 50.9,147"
-      fill="#ffd43b"/><rect class="win" x="36.6" y="151.0"
+          style="animation-delay:0.1s"/>
+    <rect class="win" x="19.3" y="168.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.4s"/>
+    <rect class="win" x="24.3" y="168.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.7s"/></g>
+  <g class="col" data-week="2"><rect x="34.6" y="139" width="16.3" height="56"
+    fill="#3776ab" rx="1"/><polygon points="34.6,139 42.8,131.0 50.9,139"
+      fill="#ffd43b"/><rect class="win" x="36.6" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="46.6" y="151.0"
+    <rect class="win" x="46.6" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="41.6" y="161.0"
+    <rect class="win" x="41.6" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="46.6" y="161.0"
+    <rect class="win" x="46.6" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.5s"/>
-    <rect class="win" x="36.6" y="171.0"
+    <rect class="win" x="36.6" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="41.6" y="171.0"
+    <rect class="win" x="41.6" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.1s"/>
-    <rect class="win" x="36.6" y="181.0"
+    <rect class="win" x="36.6" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.7s"/>
-    <rect class="win" x="46.6" y="181.0"
+    <rect class="win" x="46.6" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/></g>
   <g>
@@ -201,20 +207,26 @@
     <rect x="74.1" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="75.1" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="5"><rect x="86.5" y="161" width="16.3" height="34"
-    fill="#3776ab" rx="1"/><polygon points="86.5,161 94.7,153.0 102.8,161"
-      fill="#ffd43b"/><rect class="win" x="88.5" y="165.0"
+  <g class="col" data-week="5"><rect x="86.5" y="156" width="16.3" height="39"
+    fill="#3776ab" rx="1"/><polygon points="86.5,156 94.7,148.0 102.8,156"
+      fill="#ffd43b"/><rect class="win" x="88.5" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="98.5" y="165.0"
+    <rect class="win" x="98.5" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="93.5" y="175.0"
+    <rect class="win" x="93.5" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="98.5" y="175.0"
+    <rect class="win" x="98.5" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/></g>
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="88.5" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="93.5" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/></g>
   <g>
     <rect x="103.8" y="189" width="16.3" height="6" fill="#0d2818"/>
     <rect x="108.7" y="189" width="2" height="5" fill="#5a3a1a"/>
@@ -230,90 +242,114 @@
     <rect x="143.4" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="144.4" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="9"><rect x="155.8" y="137" width="16.3" height="58"
-    fill="#3776ab" rx="1"/><rect class="win" x="162.8" y="141.0"
+  <g class="col" data-week="9"><rect x="155.8" y="128" width="16.3" height="67"
+    fill="#3776ab" rx="1"/><rect class="win" x="162.8" y="132.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="167.8" y="141.0"
+    <rect class="win" x="167.8" y="132.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="157.8" y="151.0"
+    <rect class="win" x="157.8" y="142.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="162.8" y="151.0"
+    <rect class="win" x="162.8" y="142.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="157.8" y="161.0"
+    <rect class="win" x="157.8" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="167.8" y="161.0"
+    <rect class="win" x="167.8" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="162.8" y="171.0"
+    <rect class="win" x="162.8" y="162.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="167.8" y="171.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:3.3s"/></g>
-  <g class="col" data-week="10"><rect x="173.1" y="161" width="16.3" height="34"
-    fill="#3776ab" rx="1"/><polygon points="173.1,161 181.2,153.0 189.4,161"
-      fill="#ffd43b"/><rect class="win" x="175.1" y="165.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.0s"/>
-    <rect class="win" x="180.1" y="165.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.3s"/>
-    <rect class="win" x="175.1" y="175.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.9s"/>
-    <rect class="win" x="185.1" y="175.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/></g>
-  <g class="col" data-week="11"><rect x="190.4" y="129" width="16.3" height="66"
-    fill="#3776ab" rx="1"/><rect class="win" x="192.4" y="133.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.0s"/>
-    <rect class="win" x="202.4" y="133.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.6s"/>
-    <rect class="win" x="197.4" y="143.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.2s"/>
-    <rect class="win" x="202.4" y="143.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/>
-    <rect class="win" x="192.4" y="153.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.8s"/>
-    <rect class="win" x="197.4" y="153.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.1s"/>
-    <rect class="win" x="192.4" y="163.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.7s"/>
-    <rect class="win" x="202.4" y="163.0"
+    <rect class="win" x="167.8" y="162.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/>
-    <rect class="win" x="197.4" y="173.0"
+    <rect class="win" x="157.8" y="172.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:3.9s"/>
-    <rect class="win" x="202.4" y="173.0"
+          style="animation-delay:3.6s"/>
+    <rect class="win" x="162.8" y="172.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:4.2s"/></g>
-  <g class="col" data-week="12"><rect x="207.7" y="161" width="16.3" height="34"
-    fill="#3776ab" rx="1"/><polygon points="207.7,161 215.8,153.0 224.0,161"
-      fill="#ffd43b"/><rect class="win" x="214.7" y="165.0"
+          style="animation-delay:3.9s"/></g>
+  <g class="col" data-week="10"><rect x="173.1" y="156" width="16.3" height="39"
+    fill="#3776ab" rx="1"/><polygon points="173.1,156 181.2,148.0 189.4,156"
+      fill="#ffd43b"/><rect class="win" x="175.1" y="160.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.0s"/>
+    <rect class="win" x="180.1" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="219.7" y="165.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.6s"/>
-    <rect class="win" x="209.7" y="175.0"
+    <rect class="win" x="175.1" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="214.7" y="175.0"
+    <rect class="win" x="185.1" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.2s"/></g>
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="180.1" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/>
+    <rect class="win" x="185.1" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.4s"/></g>
+  <g class="col" data-week="11"><rect x="190.4" y="118" width="16.3" height="77"
+    fill="#3776ab" rx="1"/><rect class="win" x="192.4" y="122.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.0s"/>
+    <rect class="win" x="202.4" y="122.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.6s"/>
+    <rect class="win" x="197.4" y="132.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.2s"/>
+    <rect class="win" x="202.4" y="132.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="192.4" y="142.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="197.4" y="142.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/>
+    <rect class="win" x="192.4" y="152.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.7s"/>
+    <rect class="win" x="202.4" y="152.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.3s"/>
+    <rect class="win" x="197.4" y="162.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.9s"/>
+    <rect class="win" x="202.4" y="162.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.2s"/>
+    <rect class="win" x="192.4" y="172.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.5s"/>
+    <rect class="win" x="197.4" y="172.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.8s"/></g>
+  <g class="col" data-week="12"><rect x="207.7" y="156" width="16.3" height="39"
+    fill="#3776ab" rx="1"/><polygon points="207.7,156 215.8,148.0 224.0,156"
+      fill="#ffd43b"/><rect class="win" x="214.7" y="160.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.3s"/>
+    <rect class="win" x="219.7" y="160.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.6s"/>
+    <rect class="win" x="209.7" y="170.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.9s"/>
+    <rect class="win" x="214.7" y="170.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.2s"/>
+    <rect class="win" x="209.7" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="219.7" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.4s"/></g>
   <g>
     <rect x="225.0" y="189" width="16.3" height="6" fill="#0d2818"/>
     <rect x="229.9" y="189" width="2" height="5" fill="#5a3a1a"/>
@@ -324,71 +360,83 @@
     <rect x="247.2" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="248.2" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="15"><rect x="259.6" y="147" width="16.3" height="48"
-    fill="#3776ab" rx="1"/><polygon points="259.6,147 267.8,139.0 275.9,147"
-      fill="#ffd43b"/><rect class="win" x="266.6" y="151.0"
+  <g class="col" data-week="15"><rect x="259.6" y="139" width="16.3" height="56"
+    fill="#3776ab" rx="1"/><polygon points="259.6,139 267.8,131.0 275.9,139"
+      fill="#ffd43b"/><rect class="win" x="266.6" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="271.6" y="151.0"
+    <rect class="win" x="271.6" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="261.6" y="161.0"
+    <rect class="win" x="261.6" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="266.6" y="161.0"
+    <rect class="win" x="266.6" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="261.6" y="171.0"
+    <rect class="win" x="261.6" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="271.6" y="171.0"
+    <rect class="win" x="271.6" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="266.6" y="181.0"
+    <rect class="win" x="266.6" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="271.6" y="181.0"
+    <rect class="win" x="271.6" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/></g>
-  <g class="col" data-week="16"><rect x="276.9" y="137" width="16.3" height="58"
-    fill="#3776ab" rx="1"/><rect class="win" x="278.9" y="141.0"
+  <g class="col" data-week="16"><rect x="276.9" y="128" width="16.3" height="67"
+    fill="#3776ab" rx="1"/><rect class="win" x="278.9" y="132.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="283.9" y="141.0"
+    <rect class="win" x="283.9" y="132.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="278.9" y="151.0"
+    <rect class="win" x="278.9" y="142.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="288.9" y="151.0"
+    <rect class="win" x="288.9" y="142.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.5s"/>
-    <rect class="win" x="283.9" y="161.0"
+    <rect class="win" x="283.9" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.1s"/>
-    <rect class="win" x="288.9" y="161.0"
+    <rect class="win" x="288.9" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="278.9" y="171.0"
+    <rect class="win" x="278.9" y="162.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.7s"/>
-    <rect class="win" x="283.9" y="171.0"
+    <rect class="win" x="283.9" y="162.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:3.0s"/></g>
-  <g class="col" data-week="17"><rect x="294.2" y="161" width="16.3" height="34"
-    fill="#3776ab" rx="1"/><polygon points="294.2,161 302.4,153.0 310.5,161"
-      fill="#ffd43b"/><rect class="win" x="296.2" y="165.0"
+          style="animation-delay:3.0s"/>
+    <rect class="win" x="278.9" y="172.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.6s"/>
+    <rect class="win" x="288.9" y="172.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.2s"/></g>
+  <g class="col" data-week="17"><rect x="294.2" y="156" width="16.3" height="39"
+    fill="#3776ab" rx="1"/><polygon points="294.2,156 302.4,148.0 310.5,156"
+      fill="#ffd43b"/><rect class="win" x="296.2" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="306.2" y="165.0"
+    <rect class="win" x="306.2" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="301.2" y="175.0"
+    <rect class="win" x="301.2" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="306.2" y="175.0"
+    <rect class="win" x="306.2" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/></g>
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="296.2" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="301.2" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/></g>
   <g>
     <rect x="311.5" y="189" width="16.3" height="6" fill="#0d2818"/>
     <rect x="316.4" y="189" width="2" height="5" fill="#5a3a1a"/>
@@ -404,46 +452,52 @@
     <rect x="351.0" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="352.0" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="21"><rect x="363.5" y="147" width="16.3" height="48"
-    fill="#3776ab" rx="1"/><polygon points="363.5,147 371.6,139.0 379.8,147"
-      fill="#ffd43b"/><rect class="win" x="370.5" y="151.0"
+  <g class="col" data-week="21"><rect x="363.5" y="139" width="16.3" height="56"
+    fill="#3776ab" rx="1"/><polygon points="363.5,139 371.6,131.0 379.8,139"
+      fill="#ffd43b"/><rect class="win" x="370.5" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="375.5" y="151.0"
+    <rect class="win" x="375.5" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="365.5" y="161.0"
+    <rect class="win" x="365.5" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="370.5" y="161.0"
+    <rect class="win" x="370.5" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="365.5" y="171.0"
+    <rect class="win" x="365.5" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="375.5" y="171.0"
+    <rect class="win" x="375.5" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="370.5" y="181.0"
+    <rect class="win" x="370.5" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="375.5" y="181.0"
+    <rect class="win" x="375.5" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/></g>
-  <g class="col" data-week="22"><rect x="380.8" y="161" width="16.3" height="34"
-    fill="#3776ab" rx="1"/><polygon points="380.8,161 388.9,153.0 397.1,161"
-      fill="#ffd43b"/><rect class="win" x="382.8" y="165.0"
+  <g class="col" data-week="22"><rect x="380.8" y="156" width="16.3" height="39"
+    fill="#3776ab" rx="1"/><polygon points="380.8,156 388.9,148.0 397.1,156"
+      fill="#ffd43b"/><rect class="win" x="382.8" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="387.8" y="165.0"
+    <rect class="win" x="387.8" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="382.8" y="175.0"
+    <rect class="win" x="382.8" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="392.8" y="175.0"
+    <rect class="win" x="392.8" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/></g>
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="387.8" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/>
+    <rect class="win" x="392.8" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.4s"/></g>
   <g>
     <rect x="398.1" y="189" width="16.3" height="6" fill="#0d2818"/>
     <rect x="403.0" y="189" width="2" height="5" fill="#5a3a1a"/>
@@ -454,30 +508,30 @@
     <rect x="420.3" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="421.3" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="25"><rect x="432.7" y="147" width="16.3" height="48"
-    fill="#3776ab" rx="1"/><polygon points="432.7,147 440.8,139.0 449.0,147"
-      fill="#ffd43b"/><rect class="win" x="434.7" y="151.0"
+  <g class="col" data-week="25"><rect x="432.7" y="139" width="16.3" height="56"
+    fill="#3776ab" rx="1"/><polygon points="432.7,139 440.8,131.0 449.0,139"
+      fill="#ffd43b"/><rect class="win" x="434.7" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="439.7" y="151.0"
+    <rect class="win" x="439.7" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="434.7" y="161.0"
+    <rect class="win" x="434.7" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="444.7" y="161.0"
+    <rect class="win" x="444.7" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.5s"/>
-    <rect class="win" x="439.7" y="171.0"
+    <rect class="win" x="439.7" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.1s"/>
-    <rect class="win" x="444.7" y="171.0"
+    <rect class="win" x="444.7" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="434.7" y="181.0"
+    <rect class="win" x="434.7" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.7s"/>
-    <rect class="win" x="439.7" y="181.0"
+    <rect class="win" x="439.7" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/></g>
   <g>
@@ -500,86 +554,98 @@
     <rect x="506.8" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="507.8" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="30"><rect x="519.2" y="147" width="16.3" height="48"
-    fill="#3776ab" rx="1"/><polygon points="519.2,147 527.4,139.0 535.5,147"
-      fill="#ffd43b"/><rect class="win" x="526.2" y="151.0"
+  <g class="col" data-week="30"><rect x="519.2" y="139" width="16.3" height="56"
+    fill="#3776ab" rx="1"/><polygon points="519.2,139 527.4,131.0 535.5,139"
+      fill="#ffd43b"/><rect class="win" x="526.2" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="531.2" y="151.0"
+    <rect class="win" x="531.2" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="521.2" y="161.0"
+    <rect class="win" x="521.2" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="526.2" y="161.0"
+    <rect class="win" x="526.2" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="521.2" y="171.0"
+    <rect class="win" x="521.2" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="531.2" y="171.0"
+    <rect class="win" x="531.2" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="526.2" y="181.0"
+    <rect class="win" x="526.2" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="531.2" y="181.0"
+    <rect class="win" x="531.2" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/></g>
-  <g class="col" data-week="31"><rect x="536.5" y="147" width="16.3" height="48"
-    fill="#3776ab" rx="1"/><polygon points="536.5,147 544.7,139.0 552.8,147"
-      fill="#ffd43b"/><rect class="win" x="538.5" y="151.0"
+  <g class="col" data-week="31"><rect x="536.5" y="139" width="16.3" height="56"
+    fill="#3776ab" rx="1"/><polygon points="536.5,139 544.7,131.0 552.8,139"
+      fill="#ffd43b"/><rect class="win" x="538.5" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="543.5" y="151.0"
+    <rect class="win" x="543.5" y="143.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="538.5" y="161.0"
+    <rect class="win" x="538.5" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="548.5" y="161.0"
+    <rect class="win" x="548.5" y="153.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.5s"/>
-    <rect class="win" x="543.5" y="171.0"
+    <rect class="win" x="543.5" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.1s"/>
-    <rect class="win" x="548.5" y="171.0"
+    <rect class="win" x="548.5" y="163.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="538.5" y="181.0"
+    <rect class="win" x="538.5" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.7s"/>
-    <rect class="win" x="543.5" y="181.0"
+    <rect class="win" x="543.5" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/></g>
-  <g class="col" data-week="32"><rect x="553.8" y="161" width="16.3" height="34"
-    fill="#3776ab" rx="1"/><polygon points="553.8,161 562.0,153.0 570.2,161"
-      fill="#ffd43b"/><rect class="win" x="555.8" y="165.0"
+  <g class="col" data-week="32"><rect x="553.8" y="156" width="16.3" height="39"
+    fill="#3776ab" rx="1"/><polygon points="553.8,156 562.0,148.0 570.2,156"
+      fill="#ffd43b"/><rect class="win" x="555.8" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="565.8" y="165.0"
+    <rect class="win" x="565.8" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="560.8" y="175.0"
+    <rect class="win" x="560.8" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="565.8" y="175.0"
+    <rect class="win" x="565.8" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/></g>
-  <g class="col" data-week="33"><rect x="571.2" y="161" width="16.3" height="34"
-    fill="#3776ab" rx="1"/><polygon points="571.2,161 579.3,153.0 587.5,161"
-      fill="#ffd43b"/><rect class="win" x="578.2" y="165.0"
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="555.8" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="560.8" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/></g>
+  <g class="col" data-week="33"><rect x="571.2" y="156" width="16.3" height="39"
+    fill="#3776ab" rx="1"/><polygon points="571.2,156 579.3,148.0 587.5,156"
+      fill="#ffd43b"/><rect class="win" x="578.2" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="583.2" y="165.0"
+    <rect class="win" x="583.2" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="573.2" y="175.0"
+    <rect class="win" x="573.2" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="578.2" y="175.0"
+    <rect class="win" x="578.2" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.2s"/></g>
+          style="animation-delay:1.2s"/>
+    <rect class="win" x="573.2" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="583.2" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.4s"/></g>
   <g>
     <rect x="588.5" y="189" width="16.3" height="6" fill="#0d2818"/>
     <rect x="593.4" y="189" width="2" height="5" fill="#5a3a1a"/>
@@ -590,133 +656,157 @@
     <rect x="610.7" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="611.7" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="36"><rect x="623.1" y="137" width="16.3" height="58"
-    fill="#3776ab" rx="1"/><rect class="win" x="630.1" y="141.0"
+  <g class="col" data-week="36"><rect x="623.1" y="128" width="16.3" height="67"
+    fill="#3776ab" rx="1"/><rect class="win" x="630.1" y="132.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="635.1" y="141.0"
+    <rect class="win" x="635.1" y="132.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="625.1" y="151.0"
+    <rect class="win" x="625.1" y="142.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="630.1" y="151.0"
+    <rect class="win" x="630.1" y="142.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="625.1" y="161.0"
+    <rect class="win" x="625.1" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="635.1" y="161.0"
+    <rect class="win" x="635.1" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="630.1" y="171.0"
+    <rect class="win" x="630.1" y="162.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="635.1" y="171.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:3.3s"/></g>
-  <g class="col" data-week="37"><rect x="640.4" y="137" width="16.3" height="58"
-    fill="#3776ab" rx="1"/><rect class="win" x="642.4" y="141.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.0s"/>
-    <rect class="win" x="647.4" y="141.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.3s"/>
-    <rect class="win" x="642.4" y="151.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.9s"/>
-    <rect class="win" x="652.4" y="151.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/>
-    <rect class="win" x="647.4" y="161.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.1s"/>
-    <rect class="win" x="652.4" y="161.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.4s"/>
-    <rect class="win" x="642.4" y="171.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.7s"/>
-    <rect class="win" x="647.4" y="171.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:3.0s"/></g>
-  <g class="col" data-week="38"><rect x="657.7" y="89" width="16.3" height="106"
-    fill="#3776ab" rx="1"/><line x1="665.8" y1="89" x2="665.8" y2="77.0"
-      stroke="#ffd43b" stroke-width="1.5"/><circle class="blink" cx="665.8" cy="76.0" r="2"
-      fill="#ff4444" style="animation-delay:0.46s"/><rect class="win" x="659.7" y="93.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.0s"/>
-    <rect class="win" x="669.7" y="93.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.6s"/>
-    <rect class="win" x="664.7" y="103.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.2s"/>
-    <rect class="win" x="669.7" y="103.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/>
-    <rect class="win" x="659.7" y="113.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.8s"/>
-    <rect class="win" x="664.7" y="113.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.1s"/>
-    <rect class="win" x="659.7" y="123.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.7s"/>
-    <rect class="win" x="669.7" y="123.0"
+    <rect class="win" x="635.1" y="162.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/>
-    <rect class="win" x="664.7" y="133.0"
+    <rect class="win" x="625.1" y="172.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:3.9s"/>
-    <rect class="win" x="669.7" y="133.0"
+          style="animation-delay:3.6s"/>
+    <rect class="win" x="630.1" y="172.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:4.2s"/>
-    <rect class="win" x="659.7" y="143.0"
+          style="animation-delay:3.9s"/></g>
+  <g class="col" data-week="37"><rect x="640.4" y="128" width="16.3" height="67"
+    fill="#3776ab" rx="1"/><rect class="win" x="642.4" y="132.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:4.5s"/>
-    <rect class="win" x="664.7" y="143.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:4.8s"/>
-    <rect class="win" x="659.7" y="153.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.4s"/>
-    <rect class="win" x="669.7" y="153.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.0s"/>
-    <rect class="win" x="664.7" y="163.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.6s"/>
-    <rect class="win" x="669.7" y="163.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.9s"/><circle class="smoke" cx="662.6" cy="84.0" r="4"
-      fill="#8a8" opacity="0.6"
-      style="animation-delay:0.20s"/></g>
-  <g class="col" data-week="39"><rect x="675.0" y="147" width="16.3" height="48"
-    fill="#3776ab" rx="1"/><polygon points="675.0,147 683.2,139.0 691.3,147"
-      fill="#ffd43b"/><rect class="win" x="682.0" y="151.0"
+          style="animation-delay:0.0s"/>
+    <rect class="win" x="647.4" y="132.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="687.0" y="151.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.6s"/>
-    <rect class="win" x="677.0" y="161.0"
+    <rect class="win" x="642.4" y="142.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="682.0" y="161.0"
+    <rect class="win" x="652.4" y="142.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.2s"/>
-    <rect class="win" x="677.0" y="171.0"
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="647.4" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.8s"/>
-    <rect class="win" x="687.0" y="171.0"
+          style="animation-delay:2.1s"/>
+    <rect class="win" x="652.4" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="682.0" y="181.0"
+    <rect class="win" x="642.4" y="162.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.7s"/>
+    <rect class="win" x="647.4" y="162.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="687.0" y="181.0"
+    <rect class="win" x="642.4" y="172.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.6s"/>
+    <rect class="win" x="652.4" y="172.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.2s"/></g>
+  <g class="col" data-week="38"><rect x="657.7" y="70" width="16.3" height="125"
+    fill="#3776ab" rx="1"/><line x1="665.8" y1="70" x2="665.8" y2="58.0"
+      stroke="#ffd43b" stroke-width="1.5"/><circle class="blink" cx="665.8" cy="57.0" r="2"
+      fill="#ff4444" style="animation-delay:0.46s"/><rect class="win" x="659.7" y="74.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.0s"/>
+    <rect class="win" x="669.7" y="74.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.6s"/>
+    <rect class="win" x="664.7" y="84.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.2s"/>
+    <rect class="win" x="669.7" y="84.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="659.7" y="94.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="664.7" y="94.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/>
+    <rect class="win" x="659.7" y="104.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.7s"/>
+    <rect class="win" x="669.7" y="104.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.3s"/>
+    <rect class="win" x="664.7" y="114.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.9s"/>
+    <rect class="win" x="669.7" y="114.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.2s"/>
+    <rect class="win" x="659.7" y="124.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.5s"/>
+    <rect class="win" x="664.7" y="124.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.8s"/>
+    <rect class="win" x="659.7" y="134.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.4s"/>
+    <rect class="win" x="669.7" y="134.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.0s"/>
+    <rect class="win" x="664.7" y="144.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.6s"/>
+    <rect class="win" x="669.7" y="144.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.9s"/>
+    <rect class="win" x="659.7" y="154.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.2s"/>
+    <rect class="win" x="664.7" y="154.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.5s"/>
+    <rect class="win" x="659.7" y="164.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.1s"/>
+    <rect class="win" x="669.7" y="164.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.7s"/><circle class="smoke" cx="662.6" cy="65.0" r="4"
+      fill="#8a8" opacity="0.6"
+      style="animation-delay:0.20s"/></g>
+  <g class="col" data-week="39"><rect x="675.0" y="139" width="16.3" height="56"
+    fill="#3776ab" rx="1"/><polygon points="675.0,139 683.2,131.0 691.3,139"
+      fill="#ffd43b"/><rect class="win" x="682.0" y="143.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.3s"/>
+    <rect class="win" x="687.0" y="143.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.6s"/>
+    <rect class="win" x="677.0" y="153.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.9s"/>
+    <rect class="win" x="682.0" y="153.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.2s"/>
+    <rect class="win" x="677.0" y="163.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="687.0" y="163.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.4s"/>
+    <rect class="win" x="682.0" y="173.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.0s"/>
+    <rect class="win" x="687.0" y="173.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/></g>
   <g>
@@ -724,57 +814,63 @@
     <rect x="697.2" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="698.2" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="41"><rect x="709.6" y="99" width="16.3" height="96"
-    fill="#3776ab" rx="1"/><line x1="717.8" y1="99" x2="717.8" y2="87.0"
-      stroke="#ffd43b" stroke-width="1.5"/><circle class="blink" cx="717.8" cy="86.0" r="2"
-      fill="#ff4444" style="animation-delay:0.97s"/><rect class="win" x="711.6" y="103.0"
+  <g class="col" data-week="41"><rect x="709.6" y="82" width="16.3" height="113"
+    fill="#3776ab" rx="1"/><line x1="717.8" y1="82" x2="717.8" y2="70.0"
+      stroke="#ffd43b" stroke-width="1.5"/><circle class="blink" cx="717.8" cy="69.0" r="2"
+      fill="#ff4444" style="animation-delay:0.97s"/><rect class="win" x="711.6" y="86.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="721.6" y="103.0"
+    <rect class="win" x="721.6" y="86.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="716.6" y="113.0"
+    <rect class="win" x="716.6" y="96.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="721.6" y="113.0"
+    <rect class="win" x="721.6" y="96.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.5s"/>
-    <rect class="win" x="711.6" y="123.0"
+    <rect class="win" x="711.6" y="106.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="716.6" y="123.0"
+    <rect class="win" x="716.6" y="106.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.1s"/>
-    <rect class="win" x="711.6" y="133.0"
+    <rect class="win" x="711.6" y="116.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.7s"/>
-    <rect class="win" x="721.6" y="133.0"
+    <rect class="win" x="721.6" y="116.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/>
-    <rect class="win" x="716.6" y="143.0"
+    <rect class="win" x="716.6" y="126.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.9s"/>
-    <rect class="win" x="721.6" y="143.0"
+    <rect class="win" x="721.6" y="126.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:4.2s"/>
-    <rect class="win" x="711.6" y="153.0"
+    <rect class="win" x="711.6" y="136.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:4.5s"/>
-    <rect class="win" x="716.6" y="153.0"
+    <rect class="win" x="716.6" y="136.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:4.8s"/>
-    <rect class="win" x="711.6" y="163.0"
+    <rect class="win" x="711.6" y="146.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.4s"/>
-    <rect class="win" x="721.6" y="163.0"
+    <rect class="win" x="721.6" y="146.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.0s"/>
-    <rect class="win" x="716.6" y="173.0"
+    <rect class="win" x="716.6" y="156.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.6s"/>
-    <rect class="win" x="721.6" y="173.0"
+    <rect class="win" x="721.6" y="156.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.9s"/><circle class="smoke" cx="714.5" cy="94.0" r="4"
+          style="animation-delay:1.9s"/>
+    <rect class="win" x="711.6" y="166.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.2s"/>
+    <rect class="win" x="716.6" y="166.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.5s"/><circle class="smoke" cx="714.5" cy="77.0" r="4"
       fill="#8a8" opacity="0.6"
       style="animation-delay:1.40s"/></g>
   <g>
@@ -792,118 +888,142 @@
     <rect x="766.4" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="767.4" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="45"><rect x="778.8" y="123" width="16.3" height="72"
-    fill="#3776ab" rx="1"/><rect class="win" x="785.8" y="127.0"
+  <g class="col" data-week="45"><rect x="778.8" y="111" width="16.3" height="84"
+    fill="#3776ab" rx="1"/><rect class="win" x="785.8" y="115.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="790.8" y="127.0"
+    <rect class="win" x="790.8" y="115.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="780.8" y="137.0"
+    <rect class="win" x="780.8" y="125.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="785.8" y="137.0"
+    <rect class="win" x="785.8" y="125.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="780.8" y="147.0"
+    <rect class="win" x="780.8" y="135.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="790.8" y="147.0"
+    <rect class="win" x="790.8" y="135.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="785.8" y="157.0"
+    <rect class="win" x="785.8" y="145.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="790.8" y="157.0"
+    <rect class="win" x="790.8" y="145.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/>
-    <rect class="win" x="780.8" y="167.0"
+    <rect class="win" x="780.8" y="155.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.6s"/>
-    <rect class="win" x="785.8" y="167.0"
+    <rect class="win" x="785.8" y="155.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.9s"/>
-    <rect class="win" x="780.8" y="177.0"
+    <rect class="win" x="780.8" y="165.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:4.5s"/>
-    <rect class="win" x="790.8" y="177.0"
+    <rect class="win" x="790.8" y="165.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.1s"/></g>
+          style="animation-delay:0.1s"/>
+    <rect class="win" x="785.8" y="175.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.7s"/>
+    <rect class="win" x="790.8" y="175.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.0s"/></g>
   <g>
     <rect x="796.2" y="189" width="16.3" height="6" fill="#0d2818"/>
     <rect x="801.0" y="189" width="2" height="5" fill="#5a3a1a"/>
     <ellipse cx="802.0" cy="187.0" rx="4" ry="4" fill="#2ea043"/>
   </g>
-  <g class="col" data-week="47"><rect x="813.5" y="161" width="16.3" height="34"
-    fill="#3776ab" rx="1"/><polygon points="813.5,161 821.6,153.0 829.8,161"
-      fill="#ffd43b"/><rect class="win" x="815.5" y="165.0"
+  <g class="col" data-week="47"><rect x="813.5" y="156" width="16.3" height="39"
+    fill="#3776ab" rx="1"/><polygon points="813.5,156 821.6,148.0 829.8,156"
+      fill="#ffd43b"/><rect class="win" x="815.5" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.0s"/>
-    <rect class="win" x="825.5" y="165.0"
+    <rect class="win" x="825.5" y="160.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="820.5" y="175.0"
+    <rect class="win" x="820.5" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="825.5" y="175.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.5s"/></g>
-  <g class="col" data-week="48"><rect x="830.8" y="137" width="16.3" height="58"
-    fill="#3776ab" rx="1"/><rect class="win" x="837.8" y="141.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.3s"/>
-    <rect class="win" x="842.8" y="141.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.6s"/>
-    <rect class="win" x="832.8" y="151.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.9s"/>
-    <rect class="win" x="837.8" y="151.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.2s"/>
-    <rect class="win" x="832.8" y="161.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.8s"/>
-    <rect class="win" x="842.8" y="161.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.4s"/>
-    <rect class="win" x="837.8" y="171.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:3.0s"/>
-    <rect class="win" x="842.8" y="171.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:3.3s"/></g>
-  <g class="col" data-week="49"><rect x="848.1" y="129" width="16.3" height="66"
-    fill="#3776ab" rx="1"/><rect class="win" x="850.1" y="133.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.0s"/>
-    <rect class="win" x="855.1" y="133.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.3s"/>
-    <rect class="win" x="850.1" y="143.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:0.9s"/>
-    <rect class="win" x="860.1" y="143.0"
+    <rect class="win" x="825.5" y="170.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.5s"/>
-    <rect class="win" x="855.1" y="153.0"
+    <rect class="win" x="815.5" y="180.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.1s"/>
-    <rect class="win" x="860.1" y="153.0"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="820.5" y="180.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/></g>
+  <g class="col" data-week="48"><rect x="830.8" y="128" width="16.3" height="67"
+    fill="#3776ab" rx="1"/><rect class="win" x="837.8" y="132.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.3s"/>
+    <rect class="win" x="842.8" y="132.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.6s"/>
+    <rect class="win" x="832.8" y="142.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.9s"/>
+    <rect class="win" x="837.8" y="142.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.2s"/>
+    <rect class="win" x="832.8" y="152.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="842.8" y="152.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="850.1" y="163.0"
-          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:2.7s"/>
-    <rect class="win" x="855.1" y="163.0"
+    <rect class="win" x="837.8" y="162.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="850.1" y="173.0"
+    <rect class="win" x="842.8" y="162.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.3s"/>
+    <rect class="win" x="832.8" y="172.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.6s"/>
-    <rect class="win" x="860.1" y="173.0"
+    <rect class="win" x="837.8" y="172.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:4.2s"/></g>
+          style="animation-delay:3.9s"/></g>
+  <g class="col" data-week="49"><rect x="848.1" y="118" width="16.3" height="77"
+    fill="#3776ab" rx="1"/><rect class="win" x="850.1" y="122.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.0s"/>
+    <rect class="win" x="855.1" y="122.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.3s"/>
+    <rect class="win" x="850.1" y="132.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.9s"/>
+    <rect class="win" x="860.1" y="132.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.5s"/>
+    <rect class="win" x="855.1" y="142.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.1s"/>
+    <rect class="win" x="860.1" y="142.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.4s"/>
+    <rect class="win" x="850.1" y="152.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:2.7s"/>
+    <rect class="win" x="855.1" y="152.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.0s"/>
+    <rect class="win" x="850.1" y="162.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:3.6s"/>
+    <rect class="win" x="860.1" y="162.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.2s"/>
+    <rect class="win" x="855.1" y="172.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:4.8s"/>
+    <rect class="win" x="860.1" y="172.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:0.1s"/></g>
   <g class="col" data-week="50"><rect x="865.4" y="55" width="16.3" height="140"
     fill="#3776ab" rx="1"/><line x1="873.5" y1="55" x2="873.5" y2="43.0"
       stroke="#ffd43b" stroke-width="1.5"/><circle class="blink" cx="873.5" cy="42.0" r="2"
@@ -975,49 +1095,55 @@
           style="animation-delay:4.6s"/><circle class="smoke" cx="870.3" cy="50.0" r="4"
       fill="#8a8" opacity="0.6"
       style="animation-delay:2.00s"/></g>
-  <g class="col" data-week="51"><rect x="882.7" y="109" width="16.3" height="86"
-    fill="#3776ab" rx="1"/><rect class="win" x="889.7" y="113.0"
+  <g class="col" data-week="51"><rect x="882.7" y="94" width="16.3" height="101"
+    fill="#3776ab" rx="1"/><rect class="win" x="889.7" y="98.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="894.7" y="113.0"
+    <rect class="win" x="894.7" y="98.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="884.7" y="123.0"
+    <rect class="win" x="884.7" y="108.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="889.7" y="123.0"
+    <rect class="win" x="889.7" y="108.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="884.7" y="133.0"
+    <rect class="win" x="884.7" y="118.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="894.7" y="133.0"
+    <rect class="win" x="894.7" y="118.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="889.7" y="143.0"
+    <rect class="win" x="889.7" y="128.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="894.7" y="143.0"
+    <rect class="win" x="894.7" y="128.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.3s"/>
-    <rect class="win" x="884.7" y="153.0"
+    <rect class="win" x="884.7" y="138.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.6s"/>
-    <rect class="win" x="889.7" y="153.0"
+    <rect class="win" x="889.7" y="138.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:3.9s"/>
-    <rect class="win" x="884.7" y="163.0"
+    <rect class="win" x="884.7" y="148.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:4.5s"/>
-    <rect class="win" x="894.7" y="163.0"
+    <rect class="win" x="894.7" y="148.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.1s"/>
-    <rect class="win" x="889.7" y="173.0"
+    <rect class="win" x="889.7" y="158.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
           style="animation-delay:0.7s"/>
-    <rect class="win" x="894.7" y="173.0"
+    <rect class="win" x="894.7" y="158.0"
           width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
-          style="animation-delay:1.0s"/></g>
+          style="animation-delay:1.0s"/>
+    <rect class="win" x="884.7" y="168.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.3s"/>
+    <rect class="win" x="889.7" y="168.0"
+          width="2.5" height="2.5" fill="#fff9e0" rx="0.5"
+          style="animation-delay:1.6s"/></g>
 
   <!-- Train -->
   
@@ -1085,13 +1211,13 @@
   <g>
     <rect x="8" y="8" width="200" height="22" rx="4" fill="rgba(0,0,0,0.5)"/>
     <text x="14" y="22" font-family="monospace" font-size="10" fill="#7ee787">
-      🌍 spoorthi133's GitWorld · 175 commits
+      🌍 spoorthi133's GitWorld · 155 commits
     </text>
   </g>
   <g>
     <rect x="782" y="8" width="110" height="22" rx="4" fill="rgba(0,0,0,0.5)"/>
     <text x="788" y="22" font-family="monospace" font-size="10" fill="#7ee787">
-      🔥 1d streak
+      🔥 0d streak
     </text>
   </g>
 
